@@ -1,2 +1,2 @@
 # miraivisualization-sketch.github.io
-trang thông tin Mi project manager
+Trang thông tin Mi project manager
